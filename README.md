@@ -7,9 +7,10 @@
 Skill Bazaar gathers **Agent Skills** — the portable `SKILL.md` capability folders used by Claude and other agents — from across GitHub and the wider web into one browsable, categorized marketplace. The most popular skills are surfaced in **featured/** at the very front.
 
 ## 🔄 Current snapshot
-- **23 curated skills** are currently indexed across the category folders.
+- **71 curated skills** are currently indexed across the category folders.
 - Refreshed **2026-08-04** from the latest public snapshot of [anthropics/skills](https://github.com/anthropics/skills), alongside existing attributed entries.
 - Added **2026-08-24**: [web-search-api](research/web-search-api/) — live web-search provider selection (Tavily, Exa, Firecrawl, Brave, Serper, Google CSE, SearXNG) with current free-tier limits and correct per-provider auth shapes.
+- Updated **2026-11-30**: all 26 [GoVisit travel, availability, policy, and published-content skills](https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.4/skills) from toolkit v0.2.4, each preserved under its original MIT license.
 - Upstream additions retain their source `SKILL.md` files and include an attribution README with the upstream revision used.
 
 ## 📂 Categories
