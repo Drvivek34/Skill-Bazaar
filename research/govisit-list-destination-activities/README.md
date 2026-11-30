@@ -1,8 +1,8 @@
 # govisit-list-destination-activities
 
-Read the bounded published activities shown on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.
+Browse the activities featured on a GoVisit destination page. Use it to discover experiences the destination presents and follow their links for more detail. Results reflect the activities published on the selected page.
 
-- **Source:** [https://github.com/inhotel-io/govisit-toolkit](<https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.0/skills/govisit-list-destination-activities>)
+- **Source:** [https://github.com/inhotel-io/govisit-toolkit](https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.4/skills/govisit-list-destination-activities)
 - **Author:** inHotel Sàrl / GoVisit.ai
 - **License:** MIT (the original license is included in this folder)
 - **Category:** research

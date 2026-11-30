@@ -1,8 +1,8 @@
 # govisit-list-category-places
 
-Filter the published place cards shown on the selected destination category page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.
+Browse or filter the place cards shown for one category within a GoVisit destination. Use it to shortlist places from that category page and follow their profiles. Results cover the page's published selection.
 
-- **Source:** [https://github.com/inhotel-io/govisit-toolkit](<https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.0/skills/govisit-list-category-places>)
+- **Source:** [https://github.com/inhotel-io/govisit-toolkit](https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.4/skills/govisit-list-category-places)
 - **Author:** inHotel Sàrl / GoVisit.ai
 - **License:** MIT (the original license is included in this folder)
 - **Category:** data-analysis

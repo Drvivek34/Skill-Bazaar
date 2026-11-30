@@ -1,8 +1,8 @@
 # govisit-search-places
 
-Search GoVisit places by name or traveler intent, optionally constrained by country, destination, or proximity. Use when a traveler needs candidate places and canonical profile URLs.
+Find GoVisit places by name or by what the traveler wants to do. Use it to identify a specific place or build a shortlist within the requested geography. Returns matching places with profile links, the search scope, and any coverage limits.
 
-- **Source:** [https://github.com/inhotel-io/govisit-toolkit](<https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.0/skills/govisit-search-places>)
+- **Source:** [https://github.com/inhotel-io/govisit-toolkit](https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.4/skills/govisit-search-places)
 - **Author:** inHotel Sàrl / GoVisit.ai
 - **License:** MIT (the original license is included in this folder)
 - **Category:** research

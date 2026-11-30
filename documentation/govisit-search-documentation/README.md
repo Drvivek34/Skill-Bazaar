@@ -1,8 +1,8 @@
 # govisit-search-documentation
 
-Search the published documentation links rendered on the selected documentation index page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.
+Find relevant published documentation linked from the current GoVisit documentation index. Use it to locate a guide or reference before reading its content. Returns matching document titles and canonical links from that index.
 
-- **Source:** [https://github.com/inhotel-io/govisit-toolkit](<https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.0/skills/govisit-search-documentation>)
+- **Source:** [https://github.com/inhotel-io/govisit-toolkit](https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.4/skills/govisit-search-documentation)
 - **Author:** inHotel Sàrl / GoVisit.ai
 - **License:** MIT (the original license is included in this folder)
 - **Category:** documentation
